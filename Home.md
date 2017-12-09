@@ -78,9 +78,9 @@
 * 웹서버에 대한 설정들이 되어있는 xml파일로 filter, servlet, ContextLoader등의 설정이 되어있습니다. 현재 프로젝트에서는 1개의 서블릿, 컨텍스트로더리스너, 2개의 필터 ( 로그인, 한글 UTF-8 인코딩 ) 이 설정되어있습니다.
 
 프로젝트 버전
-*java-version 1.8
-*springframework-version 4.3.10.RELEASE
-*spring-security-version 4.2.3.RELEASE
+* java-version 1.8
+* springframework-version 4.3.10.RELEASE
+* spring-security-version 4.2.3.RELEASE
 
 라이브러리 
 * spring-jdbc 
