@@ -14,4 +14,22 @@ Welcome to the UndergraduatedManagement wiki
 ### LoginController
 * login 페이지로 매핑 시켜주는 클래스로 @RequestParam을 이용하여 로그인 에러 처리와 로그아웃처리를 했습니다.
 
+## 2. kr.ac.hansung.dao
+
+### CourseDAO
+* 강의에 대한 정보를 Database로 가져오는 비지니스로직을 수행하는 클래스입니다. 쿼리로 데이터 베이스에 요청한 후 RowMapper 인터페이스를 익명클래스로 구현하여 Course, DivisionCourse, SemesterCourse에 Setter를 이용하여 값을 넣어주고 반환하는 형식으로 되어있습니다.
+
+## 3. kr.ac.hansung.model
+
+### Coruse
+* 강의에 대한 정보를 담는 모델로서 lombok 을 이용하여 @Getter, @Setter, @NoArgsContructor, @ToString annotation을 이용하여
+ 클래스의 가독성을 높히고 @Pattern, @NotNull, @Size등을 이용하여 컨트롤러에서 @Valid annotation을 사용 했을 때 검증할 수 있도록 구현했습니다.
+
+### DivisionCourse
+* 교과 분류에 대한 학점의 합을 저장하는 모델로서 분류와 총학점에 대한 정보를 담습니다. @Getter, @Setter, @NoArgsContructor, @ToString annotation을 사용하여 작성했습니다.
+
+### SemesterCourse
+* 학기 구분으로 총학점을 갖는 모델로서 @Getter, @Setter, @NoArgsContructor, @ToString annotation을 사용하여 작성하였습니다.
+
 ***
+
