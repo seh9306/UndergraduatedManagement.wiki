@@ -1,5 +1,12 @@
-Welcome to the UndergraduatedManagement wiki
+# UndergraduatedManagement wiki
 
+이 프로젝트는 학사관리 홈페이지를 스프링으로 제작한 웹 프로젝트입니다.
+프로젝트에는 다음과 같은 기능이 있습니다.
+① 학기별 이수 학점 조회 
+② 이수 구분별 학점 조회 
+③ 수강 신청하기 
+④ 수강 신청 조회 
+⑤ 로그인
 
 # Java Source
 
@@ -31,5 +38,8 @@ Welcome to the UndergraduatedManagement wiki
 ### SemesterCourse
 * 학기 구분으로 총학점을 갖는 모델로서 @Getter, @Setter, @NoArgsContructor, @ToString annotation을 사용하여 작성하였습니다.
 
+## 4. kr.ac.hansung.service
+### CourseService
+* 비지니스 로직계층을 수행하는 CourseDAO에서 데이터를 받아 Controller에게 전달하는 작업을 수행하는 모델입니다.
 ***
 
