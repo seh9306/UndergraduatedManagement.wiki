@@ -42,4 +42,23 @@
 ### CourseService
 * 비지니스 로직계층을 수행하는 CourseDAO에서 데이터를 받아 Controller에게 전달하는 작업을 수행하는 모델입니다.
 ***
+# WEB Source
+## resource
+### css
+* 페이지의 정적인 디자인을 제공하는 css 파일들이 들어있습니다. main.css는 페이지들의 전체적인 css 구성이며, style.css는 로그인페이지를 위한 css입니다.
+## WEB-INF
+### props
+* jdbc.properties는 데이터베이스에 연동하기 위한 DataSource에 들어갈 값들을 저장한 property placeholder 입니다.
+
+### appServlet
+1. dao-context
+* 데이터베이스에 대한 dataSource빈을 생성하고 kr.ac.hansung.dao 패키지에 있는 컨트롤러들을 스캔하여 생성해달라는 설정들이 되어있습니다. ContextConfigLocation설정은 web.xml에 있습니다.
+2. security-context
+* 로그인에 대한 처리를 어떻게 할 것인가에 대한 내용이 들어있는 설정 파일로 현재 파일은 database 기반으로 로그인이 되고 login, logout url을 제외하고 현재 매핑되어진 모든 url은 isAuthenticated()로 access 제한이 걸려있습니다.
+3. service-context
+* component-scan을 이용하여 kr.ac.hansung.service 패키지를 찾아서 서비스 모델을 빈을 만들어줍니다.
+4. servlet-context
+* 서블릿에 대한 설정파일로 annotation-driven 태그를 사용하여 어노테이션 사용을 하도록 했고 ViewResolver를 이용하여 url을 통해 올바른 경로에 있는 페이지로 갈 수 있도록 prefix, suffix를 입력해주었습니다.
+### views
+
 
