@@ -60,5 +60,34 @@
 4. servlet-context
 * 서블릿에 대한 설정파일로 annotation-driven 태그를 사용하여 어노테이션 사용을 하도록 했고 ViewResolver를 이용하여 url을 통해 올바른 경로에 있는 페이지로 갈 수 있도록 prefix, suffix를 입력해주었습니다.
 ### views
+1. applyCourse.jsp
+* 수강신청을 하는 페이지로서 버퍼링과 jstl을 이용할 수 있도록 태그 라이브러리 선언하여 작성하였습니다. 컨트롤러의 @Valid annotation을 만나 검증을 통하고 검증이 실패하면 버퍼링을 통해 다시 form을 채워주고 수강신청이 성공했을 경우 JavaScript를 이요하여 alert창을 띄워주도록 하였습니다.
+2. details.jsp
+* 학기별 조회를 한 이후 상세보기를 통해 들어오면 보여주는 페이지입니다. jstl tag library를 이용하여 반복적인 작업을 간결하게 풀어냈습니다.
+3. divisionCourse.jsp
+* 구분에 따라 총학점을 보여주는 페이지로 details와 유사하게 페이지가 구성되어있습니다.
+4. home.jsp
+* 로그인을 했을 경우 보여지는 첫 페이지로 학기별 이수학점 조회, 이수 구분별 학점 조회, 수강신청, 수강신청조회, 로그아웃 메뉴가 있습니다.
+5. login.jsp
+* 로그인이 되어있지 않을 경우 redirection되는 페이지로 로그인 form이 제공되어져 있습니다.
+6. searchCourse.jsp
+* 수강신청이 된 데이터를 불러오는 페이지로 수강신청을 하지 않았으면 수강신청 목록이 없다고 나오도록 구성했습니다.
+7. semesterCourse.jsp
+* 학기별 이수학점 조회 페이지로 학기 별로 총학점이 나오고 상세보기를 통해 학기별 상세 이수 내용을 확인할 수 있습니다.
+## web.xml
+* 웹서버에 대한 설정들이 되어있는 xml파일로 filter, servlet, ContextLoader등의 설정이 되어있습니다. 현재 프로젝트에서는 1개의 서블릿, 컨텍스트로더리스너, 2개의 필터 ( 로그인, 한글 UTF-8 인코딩 ) 이 설정되어있습니다.
 
+프로젝트 버전
+*<java-version>1.8
+*<springframework-version>4.3.10.RELEASE
+*<spring-security-version>4.2.3.RELEASE
 
+라이브러리 
+*<!-- spring-jdbc -->
+*<!-- commons-dbcp2 -->
+*<!-- mysql-connector-java -->
+*<!-- lombok -->
+*<!-- hibernate-validator -->
+*<!-- spring-security-config -->
+*<!-- spring-security-web -->
+*<!-- spring-security-core -->
